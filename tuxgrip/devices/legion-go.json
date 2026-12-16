@@ -1,0 +1,39 @@
+{
+  "name": "Legion Go",
+  "maker": "Lenovo",
+  "match": {"sys_vendor": "LENOVO", "product_name": ["83E1"]},
+  "drawing": "legion-go.svg",
+  "reader": "legion_go",
+  "hidraw": {"vendor": "17EF", "interface": "02"},
+  "driver": "The Legion Go HID driver from the OGC kernel, included in Bazzite, CachyOS Handheld and Nobara",
+  "root": "/sys/class/leds/go:rgb:joystick_rings",
+  "settings": {
+    "light_enabled":     {"path": "enabled", "kind": "switch"},
+    "light_effect":      {"path": "effect", "kind": "choice", "options": "effect_index"},
+    "light_color":       {"path": "multi_intensity", "kind": "color"},
+    "light_brightness":  {"path": "brightness", "kind": "range", "max": 100},
+    "light_speed":       {"path": "speed", "kind": "range", "max": 100},
+    "rumble":            {"path": "device/rumble_intensity", "kind": "choice", "options": "device/rumble_intensity_index"},
+    "left_notify":       {"path": "device/left_handle/rumble_notification", "kind": "switch"},
+    "right_notify":      {"path": "device/right_handle/rumble_notification", "kind": "switch"},
+    "left_gyro":         {"path": "device/left_handle/imu_enabled", "kind": "switch"},
+    "right_gyro":        {"path": "device/right_handle/imu_enabled", "kind": "switch"},
+    "touchpad_enabled":  {"path": "device/touchpad/enabled", "kind": "switch"},
+    "touchpad_rumble":   {"path": "device/touchpad/vibration_enabled", "kind": "switch"},
+    "touchpad_strength": {"path": "device/touchpad/vibration_intensity", "kind": "choice", "options": "device/touchpad/vibration_intensity_index"},
+    "mouse_dpi":         {"path": "device/fps_mode_dpi", "kind": "choice", "options": "device/fps_mode_dpi_index"},
+    "left_calibrate_stick":    {"path": "device/left_handle/calibrate_joystick", "kind": "calibration", "status": "device/left_handle/calibrate_joystick_status"},
+    "right_calibrate_stick":   {"path": "device/right_handle/calibrate_joystick", "kind": "calibration", "status": "device/right_handle/calibrate_joystick_status"},
+    "left_calibrate_trigger":  {"path": "device/left_handle/calibrate_trigger", "kind": "calibration", "status": "device/left_handle/calibrate_trigger_status"},
+    "right_calibrate_trigger": {"path": "device/right_handle/calibrate_trigger", "kind": "calibration", "status": "device/right_handle/calibrate_trigger_status"},
+    "left_calibrate_gyro":     {"path": "device/left_handle/calibrate_gyro", "kind": "calibration", "status": "device/left_handle/calibrate_gyro_status"},
+    "right_calibrate_gyro":    {"path": "device/right_handle/calibrate_gyro", "kind": "calibration", "status": "device/right_handle/calibrate_gyro_status"}
+  },
+  "facts": {
+    "firmware_base": "device/firmware_version",
+    "firmware_left": "device/left_handle/firmware_version",
+    "firmware_right": "device/right_handle/firmware_version",
+    "mode": "device/mode",
+    "fps_switch": "device/fps_switch_status"
+  }
+}

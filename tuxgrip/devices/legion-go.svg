@@ -1,0 +1,98 @@
+<svg viewBox="-60 -30 852 510" class="drawing" xmlns="http://www.w3.org/2000/svg" role="img" data-label="drawing">
+  <defs>
+    <linearGradient id="gradBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#191a1d"/><stop offset="1" stop-color="#0c0d0f"/></linearGradient>
+  </defs>
+  <clipPath id="cp824"><rect x="824" y="-40" width="176" height="500"/></clipPath>
+  <g transform="translate(1000,0) scale(-1,1)">
+    <g data-b="LeftBumper" class="shoulder"><path class="outline" d="M836.0 21.2 L846.0 24.0 L905.0 43.9 L940.0 59.3 L950.0 66.4"/><path class="core" d="M836.0 21.2 L846.0 24.0 L905.0 43.9 L940.0 59.3 L950.0 66.4"/></g>
+    <g clip-path="url(#cp824)"><path class="body" d="M176 21 L164 22 L130 32 L89 47 L61 60 L50 68 L42 78 L36 90 L31 102 L31 346 L36 358 L42 370 L50 380 L61 388 L89 401 L130 416 L164 426 L176 427 Z M824 21 L836 21 L846 24 L905 44 L940 59 L950 66 L957 74 L962 82 L966 95 L968 110 L968 338 L966 353 L962 366 L957 374 L950 382 L940 389 L905 404 L846 424 L836 427 L824 427 Z"/></g>
+    <path class="body" d="M824 21 V427"/>
+    <path data-b="LeftTrigger" class="bt trigger" d="M834.0 30.2 L834.0 30.0 L843.2 32.5 L901.8 52.3 L936.0 67.3 L944.1 73.2 Q944.1 84.0 932.1 84.0 L834.0 84.0 Z"/>
+    <rect data-b="LeftPaddle1" x="833" y="175" width="35" height="73" rx="9" class="bt"/>
+    <rect data-b="LeftPaddle2" x="833" y="260" width="35" height="70" rx="9" class="bt"/>
+    <rect class="glyph" x="838" y="350" width="13" height="28" rx="5"/>
+  </g>
+  <g class="caption"><text x="100" y="18">LB</text><text x="111" y="104">LT</text><text x="124" y="216" class="end">Y1</text><text x="124" y="300" class="end">Y2</text><text x="100" y="455" class="face" data-t="back"></text><text x="100" y="470" class="face" data-t="left_side"></text></g>
+  <clipPath id="cpF824"><rect x="824" y="-40" width="176" height="500"/></clipPath>
+  <g transform="translate(1170,0) scale(-1,1)">
+    <g data-b="LeftBumper" class="shoulder"><path class="outline" d="M836.0 21.2 L846.0 24.0 L905.0 43.9 L940.0 59.3 L950.0 66.4"/><path class="core" d="M836.0 21.2 L846.0 24.0 L905.0 43.9 L940.0 59.3 L950.0 66.4"/></g>
+    <g clip-path="url(#cpF824)"><path class="body" d="M176 21 L164 22 L130 32 L89 47 L61 60 L50 68 L42 78 L36 90 L31 102 L31 346 L36 358 L42 370 L50 380 L61 388 L89 401 L130 416 L164 426 L176 427 Z M824 21 L836 21 L846 24 L905 44 L940 59 L950 66 L957 74 L962 82 L966 95 L968 110 L968 338 L966 353 L962 366 L957 374 L950 382 L940 389 L905 404 L846 424 L836 427 L824 427 Z"/></g>
+    <path class="body" d="M824 21 V427"/>
+  </g>
+  <g class="caption"><text x="270" y="18">LB</text></g>
+  <clipPath id="cpF0"><rect x="0" y="-40" width="176" height="500"/></clipPath>
+  <g transform="translate(562,0) scale(-1,1)">
+    <g data-b="RightBumper" class="shoulder"><path class="outline" d="M164.0 22.4 L130.0 32.0 L89.0 46.6 L61.0 59.6 L50.0 68.0"/><path class="core" d="M164.0 22.4 L130.0 32.0 L89.0 46.6 L61.0 59.6 L50.0 68.0"/></g><rect data-b="M1" x="25" y="100" width="12" height="65" rx="5" class="bt side"/><rect data-b="RightPaddle3" x="25" y="170" width="12" height="68" rx="5" class="bt side"/>
+    <g clip-path="url(#cpF0)"><path class="body" d="M176 21 L164 22 L130 32 L89 47 L61 60 L50 68 L42 78 L36 90 L31 102 L31 346 L36 358 L42 370 L50 380 L61 388 L89 401 L130 416 L164 426 L176 427 Z M824 21 L836 21 L846 24 L905 44 L940 59 L950 66 L957 74 L962 82 L966 95 L968 110 L968 338 L966 353 L962 366 L957 374 L950 382 L940 389 L905 404 L846 424 L836 427 L824 427 Z"/></g>
+    <path class="body" d="M176 21 V427"/>
+  </g>
+  <g class="caption"><text x="462" y="18">RB</text></g><g class="caption"><text x="526" y="156" class="end">M1</text><text x="526" y="208" class="end">M2</text></g>
+  <clipPath id="cpFE"><rect x="0" y="-40" width="172" height="500"/></clipPath>
+  <clipPath id="cpFD"><rect x="827" y="-40" width="200" height="500"/></clipPath>
+  <g transform="translate(174,0)">
+    <circle id="ringL" cx="78" cy="113" r="33" class="ring-light"/>
+    <circle cx="78" cy="113" r="29" class="ring-axis"/>
+    <circle id="cap-L" cx="78" cy="113" r="21" class="bt"/>
+    <circle id="cap-L2" data-b="LeftStick" cx="78" cy="113" r="14" class="bt inner"/>
+    <path data-b="Guide" class="bt" d="M116 69.5 L121.5 64 H142.5 L148 69.5 L142.5 75 H121.5 Z" transform="rotate(45 132 69.5)"/>
+    <circle cx="149" cy="54" r="4.2" class="glyph" transform="rotate(-20 149 54)"/>
+    <path data-b="DPadUp" class="bt" d="M106 183 V160 Q106 155 111 155 H125 Q130 155 130 160 V183 L118 193 Z"/>
+    <path data-b="DPadDown" class="bt" d="M106 203 V226 Q106 231 111 231 H125 Q130 231 130 226 V203 L118 193 Z"/>
+    <path data-b="DPadLeft" class="bt" d="M108 181 H85 Q80 181 80 186 V200 Q80 205 85 205 H108 L118 193 Z"/>
+    <path data-b="DPadRight" class="bt" d="M128 181 H151 Q156 181 156 186 V200 Q156 205 151 205 H128 L118 193 Z"/>
+    <path data-b="Start" class="bt" d="M108 279 H132 L138 285 L132 291 H108 L102 285 Z"/>
+    <path class="glyph thick" d="M147.5 281.5 h8 M147.5 285 h8 M147.5 288.5 h8"/>
+    <path data-b="Select" class="bt" d="M108 324 H132 L138 330 L132 336 H108 L102 330 Z"/>
+    <path class="glyph" d="M146.5 328 h6.5 v5.5 h-6.5 z M149.5 328 v-3 h6.5 v5.5 h-3"/>
+    <g class="caption"></g>
+  </g>
+  <g transform="translate(-441,0)">
+    <path data-b="QuickAccess" class="bt" d="M847 66.5 L852.5 61 H873.5 L879 66.5 L873.5 72 H852.5 Z" transform="rotate(-45 863 66.5)"/>
+    <path class="glyph" d="M842 49 H856 M842 56 H856"/><circle cx="852" cy="49" r="2" class="glyph dot"/><circle cx="846" cy="56" r="2" class="glyph dot"/>
+    <g data-b="North" class="bt"><circle cx="914" cy="87" r="13"/></g><text x="914" y="92" class="letter">Y</text>
+    <g data-b="West" class="bt"><circle cx="886" cy="114" r="13"/></g><text x="886" y="119" class="letter">X</text>
+    <g data-b="East" class="bt"><circle cx="941" cy="114" r="13"/></g><text x="941" y="119" class="letter">B</text>
+    <g data-b="South" class="bt"><circle cx="914" cy="142" r="13"/></g><text x="914" y="147" class="letter">A</text>
+    <circle id="ringR" cx="873" cy="193" r="33" class="ring-light"/>
+    <circle cx="873" cy="193" r="29" class="ring-axis"/>
+    <circle id="cap-R" cx="873" cy="193" r="21" class="bt"/>
+    <circle id="cap-R2" data-b="RightStick" cx="873" cy="193" r="14" class="bt inner"/>
+    <rect data-b="TouchpadPress" id="touchpad" x="834" y="245" width="91" height="90" rx="4" class="bt"/>
+    <circle id="touchDot" cx="879" cy="290" r="0" class="touch"/>
+    <g class="caption"><text x="879" y="355">Touchpad</text></g>
+  </g>
+  <clipPath id="cp0"><rect x="0" y="-40" width="176" height="500"/></clipPath>
+  <g transform="translate(731,0) scale(-1,1)">
+    <g data-b="RightBumper" class="shoulder"><path class="outline" d="M164.0 22.4 L130.0 32.0 L89.0 46.6 L61.0 59.6 L50.0 68.0"/><path class="core" d="M164.0 22.4 L130.0 32.0 L89.0 46.6 L61.0 59.6 L50.0 68.0"/></g>
+    <rect data-b="M1" x="25" y="100" width="12" height="65" rx="5" class="bt side"/><rect data-b="RightPaddle3" x="25" y="170" width="12" height="68" rx="5" class="bt side"/>
+    <g clip-path="url(#cp0)"><path class="body" d="M176 21 L164 22 L130 32 L89 47 L61 60 L50 68 L42 78 L36 90 L31 102 L31 346 L36 358 L42 370 L50 380 L61 388 L89 401 L130 416 L164 426 L176 427 Z M824 21 L836 21 L846 24 L905 44 L940 59 L950 66 L957 74 L962 82 L966 95 L968 110 L968 338 L966 353 L962 366 L957 374 L950 382 L940 389 L905 404 L846 424 L836 427 L824 427 Z"/></g>
+    <path class="body" d="M176 21 V427"/>
+    <path data-b="RightTrigger" class="bt trigger" d="M166.4 31.3 L166.3 31.1 L132.8 40.6 L92.3 55.0 L65.3 67.5 L56.2 74.5 Q56.2 84.0 68.2 84.0 L166.4 84.0 Z"/>
+    <g transform="translate(0,12) rotate(28 158 109)">
+      <rect data-b="Wheel" x="150" y="92" width="16" height="34" rx="6" class="bt"/>
+      <rect data-b="WheelUp" class="wheel" x="150" y="92" width="16" height="34" rx="6"/>
+      <rect data-b="WheelDown" class="wheel" x="150" y="92" width="16" height="34" rx="6"/>
+      <path data-b="WheelUp" class="wheel-arrow" d="M158 118 V100 M153.5 105 L158 100 L162.5 105"/>
+      <path data-b="WheelDown" class="wheel-arrow" d="M158 100 V118 M153.5 113 L158 118 L162.5 113"/>
+    </g>
+    <rect data-b="RightPaddle2" x="69" y="178" width="52" height="70" rx="9" class="bt"/>
+    <rect data-b="RightPaddle1" x="133" y="178" width="35" height="70" rx="10" class="bt"/>
+    <rect class="glyph" x="149" y="350" width="13" height="28" rx="5"/>
+  </g>
+  <g class="caption"><text x="631" y="18">RB</text><text x="620" y="104">RT</text><text x="561" y="152" class="start">Scroll</text><text x="636" y="268">M3</text><text x="581" y="268">Y3</text><text x="690" y="137" class="end">M1</text><text x="690" y="209" class="end">M2</text><text x="631" y="455" class="face" data-t="back"></text><text x="631" y="470" class="face" data-t="right_side"></text></g>
+  <g class="caption"><text x="273" y="455" class="face" data-t="front"></text><text x="273" y="470" class="face" data-t="left_side"></text><text x="459" y="455" class="face" data-t="front"></text><text x="459" y="470" class="face" data-t="right_side"></text></g>
+  <g class="bars">
+    <defs>
+      <linearGradient id="gradTrigger" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="150">
+        <stop offset="0" stop-color="#3daee9"/><stop offset="0.5" stop-color="#3daee9"/><stop offset="0.8" stop-color="#f2c230"/><stop offset="1" stop-color="#ef4444"/>
+      </linearGradient>
+      <linearGradient id="gradAxis" gradientUnits="userSpaceOnUse" x1="0" y1="214" x2="0" y2="360">
+        <stop offset="0" stop-color="#ef4444"/><stop offset="0.1" stop-color="#f2c230"/><stop offset="0.25" stop-color="#3daee9"/><stop offset="0.75" stop-color="#3daee9"/><stop offset="0.9" stop-color="#f2c230"/><stop offset="1" stop-color="#ef4444"/>
+      </linearGradient>
+    </defs>
+    <text x="-22" y="0" class="bar-label">LT</text><clipPath id="cpLT"><rect x="-28" y="10" width="12" height="140" rx="6"/></clipPath><rect x="-28" y="10" width="12" height="140" rx="6" class="track"/><rect id="fLT" fill="url(#gradTrigger)" x="-28" y="10" width="12" height="0" class="level" clip-path="url(#cpLT)"/><text id="pLT" x="-22" y="166" class="bar-label">0%</text>
+    <text x="753" y="0" class="bar-label">RT</text><clipPath id="cpRT"><rect x="747" y="10" width="12" height="140" rx="6"/></clipPath><rect x="747" y="10" width="12" height="140" rx="6" class="track"/><rect id="fRT" fill="url(#gradTrigger)" x="747" y="10" width="12" height="0" class="level" clip-path="url(#cpRT)"/><text id="pRT" x="753" y="166" class="bar-label">0%</text>
+    <text x="-21" y="202" class="bar-label small" data-t="left_stick"></text><text x="-36" y="221" class="arrow">→</text><clipPath id="cpaLX"><rect x="-42" y="226" width="12" height="146" rx="6"/></clipPath><rect x="-42" y="226" width="12" height="146" rx="6" class="track"/><rect id="faLX" fill="url(#gradAxis)" x="-42" y="226" width="12" height="0" class="level" clip-path="url(#cpaLX)"/><line x1="-45" y1="299" x2="-27" y2="299" class="zero"/><text x="-36" y="388" class="arrow">←</text><text id="pLX" x="-36" y="406" class="percent">0%</text><text x="-6" y="221" class="arrow">↑</text><clipPath id="cpaLY"><rect x="-12" y="226" width="12" height="146" rx="6"/></clipPath><rect x="-12" y="226" width="12" height="146" rx="6" class="track"/><rect id="faLY" fill="url(#gradAxis)" x="-12" y="226" width="12" height="0" class="level" clip-path="url(#cpaLY)"/><line x1="-15" y1="299" x2="3" y2="299" class="zero"/><text x="-6" y="388" class="arrow">↓</text><text id="pLY" x="-6" y="406" class="percent">0%</text>
+    <text x="753" y="202" class="bar-label small" data-t="right_stick"></text><text x="738" y="221" class="arrow">→</text><clipPath id="cpaRX"><rect x="732" y="226" width="12" height="146" rx="6"/></clipPath><rect x="732" y="226" width="12" height="146" rx="6" class="track"/><rect id="faRX" fill="url(#gradAxis)" x="732" y="226" width="12" height="0" class="level" clip-path="url(#cpaRX)"/><line x1="729" y1="299" x2="747" y2="299" class="zero"/><text x="738" y="388" class="arrow">←</text><text id="pRX" x="738" y="406" class="percent">0%</text><text x="768" y="221" class="arrow">↑</text><clipPath id="cpaRY"><rect x="762" y="226" width="12" height="146" rx="6"/></clipPath><rect x="762" y="226" width="12" height="146" rx="6" class="track"/><rect id="faRY" fill="url(#gradAxis)" x="762" y="226" width="12" height="0" class="level" clip-path="url(#cpaRY)"/><line x1="759" y1="299" x2="777" y2="299" class="zero"/><text x="768" y="388" class="arrow">↓</text><text id="pRY" x="768" y="406" class="percent">0%</text>
+  </g>
+</svg>
