@@ -1,0 +1,50 @@
+:root { --bg: #0a0608; --card: #150d12; --line: #3a2431; --text: #f3ebee; --soft: #a8929c; --accent: #ff9270; --tint: rgb(255 146 112 / .16); --dark: #40152f; color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, "Noto Sans", sans-serif; min-height: 100vh; display: flex; flex-direction: column }
+button, input { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+header { display: flex; flex-wrap: wrap; gap: 10px 32px; align-items: center; justify-content: space-between; padding: 14px clamp(14px, 3vw, 32px) 0 }
+h1 { font-size: 21px; font-weight: 650; margin: 0 } header p { margin: 0; color: var(--soft); font-size: 13.5px }
+h2 { font-size: 16px; font-weight: 650; margin: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 30px }
+nav { display: flex; flex-wrap: wrap; gap: 4px }
+nav button { min-height: 42px; padding: 0 15px; border: 0; border-radius: 10px; background: none; color: var(--soft); cursor: pointer }
+nav button:hover { color: var(--text) } nav [aria-selected=true] { background: var(--dark); color: #fff; font-weight: 600 }
+main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: 16px clamp(14px, 3vw, 32px) 28px }
+[role=tabpanel][hidden] { display: none }
+.note { color: var(--soft); font-size: 13.5px; margin: 0 } .row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px 18px; display: grid; gap: 12px; align-content: start }
+.card .line { display: flex; justify-content: space-between; align-items: center; gap: 12px } .label { color: var(--soft); font-size: 13.5px }
+.chips { display: flex; flex-wrap: wrap; gap: 7px }
+.chip, .primary { min-height: 38px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px; background: none; cursor: pointer }
+.chip:hover { border-color: var(--soft) } .chip.on { border-color: var(--accent); background: var(--tint) } .chip:disabled, .primary:disabled { opacity: .4; cursor: default }
+.primary { background: var(--accent); border-color: var(--accent); color: #2a0d05; font-weight: 650 }
+.switch { width: 48px; height: 28px; border-radius: 14px; border: 1px solid var(--line); background: #21151c; position: relative; cursor: pointer; flex: none; padding: 0 }
+.switch::after { content: ""; position: absolute; top: 4px; left: 4px; width: 18px; height: 18px; border-radius: 50%; background: var(--soft); transition: left .15s }
+.switch[aria-checked=true] { border-color: var(--accent); background: var(--tint) } .switch[aria-checked=true]::after { left: 24px; background: var(--accent) }
+input[type=range] { width: 100%; accent-color: var(--accent); height: 30px } input[type=color] { width: 40px; height: 34px; border: 1px solid var(--line); border-radius: 9px; background: none; padding: 2px; cursor: pointer }
+.swatches { display: flex; flex-wrap: wrap; gap: 8px; align-items: center } .swatch { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--line); cursor: pointer; padding: 0 } .swatch.on { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent) }
+.off { opacity: .4; pointer-events: none } dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 16px; margin: 0; font-size: 14px } dt { color: var(--soft) } dd { margin: 0; overflow-wrap: anywhere }
+ol { margin: 0; padding-left: 20px; display: grid; gap: 5px } .good { color: #7ddf9c } .bad { color: #ff6b6b }
+#toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--dark); border-radius: 10px; padding: 10px 18px; opacity: 0; transition: opacity .2s; pointer-events: none } #toast.show { opacity: 1 }
+#about { max-width: 620px } #about img { width: 84px } #about > * + * { margin-top: 14px } a { color: var(--accent) } a.chip, a.primary { display: inline-flex; align-items: center; color: var(--text); text-decoration: none } a.primary { color: #2a0d05 }
+
+/* the drawing */
+.drawing { width: 100%; display: block; max-height: calc(100vh - 150px) }
+.body { fill: url(#gradBody); stroke: #9a8a92; stroke-width: 1.6; stroke-linejoin: round }
+.bt { fill: #171116; stroke: #b0a1a8; stroke-width: 1.4; transition: fill .06s, stroke .06s } .bt.on { fill: #56283a; stroke: var(--accent); stroke-width: 2.2 } .bt.moving { stroke: var(--accent); stroke-width: 2.2 } .bt.inner { fill: #1f181d } .bt.inner.on { fill: #8a3f3a }
+.glyph { fill: none; stroke: #9a8a92; stroke-width: 1.2 } .glyph.dot { fill: #171116 } .glyph.thick { stroke-width: 1.8 }
+.ring-light { fill: none; stroke: #2f262b; stroke-width: 4 } .ring-axis { fill: none; stroke: #2f262b; stroke-dasharray: 2 4 } .touch { fill: var(--accent) }
+.caption text { fill: #a8929c; font-size: 14px; text-anchor: middle } .caption text.face { font-size: 11px; fill: #7d6b74 } .caption text.start { text-anchor: start } .caption text.end { text-anchor: end }
+.letter { fill: #b0a1a8; font-size: 13px; font-weight: 600; text-anchor: middle; pointer-events: none }
+.shoulder path { fill: none; stroke-linecap: round; stroke-linejoin: round } .shoulder .outline { stroke: #b0a1a8; stroke-width: 13.4 } .shoulder .core { stroke: #171116; stroke-width: 10.6 } .shoulder.on .outline { stroke: var(--accent); stroke-width: 14.2 } .shoulder.on .core { stroke: #56283a }
+.wheel, .wheel-arrow { fill: none; stroke: none } .wheel.on { stroke: var(--accent); stroke-width: 2.2 } .wheel-arrow.on { stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+.bar-label { fill: #a8929c; font-size: 14px; text-anchor: middle; font-variant-numeric: tabular-nums } .bar-label.small { font-size: 11px } .percent { fill: #d8cbd1; font: 10px ui-monospace, monospace; text-anchor: middle } .arrow { fill: #d8cbd1; font-size: 13px; text-anchor: middle }
+.track { fill: #171116; stroke: #43323b } .zero { stroke: #a8929c; stroke-width: 1.4 }
+#gradBody stop:first-child { stop-color: #20171d } #gradBody stop:last-child { stop-color: #100a0e }
+
+/* gyroscope */
+.dials { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-bottom: 16px } .pair { display: flex; justify-content: center; gap: 12px } .pair figure { margin: 0; flex: 1; max-width: 210px; text-align: center } .pair svg { width: 100% }
+.rim { fill: #171116; stroke: #b0a1a8; stroke-width: 1.4 } .inner-rim { fill: none; stroke: #43323b; stroke-dasharray: 2 3 } .cross, .tick { stroke: #43323b } .tick { stroke: #7d6b74 } .mark { fill: #a8929c; font-size: 8px; text-anchor: middle }
+.bubble { fill: var(--tint); stroke: var(--accent); stroke-width: 2 } .trail, .hand { stroke: var(--accent) } .trail { opacity: .5 } .hand { stroke-width: 2.4; stroke-linecap: round } .arc { fill: none; stroke: var(--accent); stroke-width: 3; opacity: .45 } .tip { fill: var(--accent) } .angles { justify-content: center; grid-template-columns: auto auto } .angles dd { text-align: right; min-width: 8em; font-variant-numeric: tabular-nums }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
