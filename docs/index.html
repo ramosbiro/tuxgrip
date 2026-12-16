@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TuxGrip: the controllers of your Linux handheld</title>
+<meta name="description" content="Live test, lights, vibration and calibration for the controllers of Linux handhelds, on a drawing of your own device. Free and open source. Starts with the Legion Go.">
+<link rel="canonical" href="https://ramosbiro.github.io/tuxgrip/">
+<meta property="og:title" content="TuxGrip: the controllers of your Linux handheld">
+<meta property="og:description" content="Test, set up and calibrate, on a drawing of your own device. Try it in the page.">
+<meta property="og:image" content="https://ramosbiro.github.io/tuxgrip/cover.jpg">
+<meta property="og:url" content="https://ramosbiro.github.io/tuxgrip/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#40152f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="icon.svg" alt="" width="38" height="38">TuxGrip</a>
+  <nav><button class="lang" type="button">PT</button><a class="button quiet" href="https://github.com/ramosbiro/tuxgrip">GitHub</a></nav>
+</header>
+<main>
+<section id="top">
+  <h1 data-pt="Seu portátil, desenhado e sob controle">Your handheld, drawn and under control</h1>
+  <div class="lead">
+    <p data-pt="Teste cada botão, ajuste luzes e vibração e calibre os controles, no desenho do seu próprio aparelho. Começa pelo Legion Go, no Linux.">Test every button, set up lights and vibration and calibrate the controllers, on a drawing of your own device. It starts with the Legion Go, on Linux.</p>
+    <p class="actions"><a class="button" href="#install" data-pt="Instalar">Install</a><a class="button quiet" href="https://github.com/ramosbiro/tuxgrip/releases/latest" data-pt="Baixar">Download</a></p>
+  </div>
+  <figure>
+    <iframe id="app" title="TuxGrip" loading="lazy"></iframe>
+    <figcaption data-pt="É o programa de verdade, com um aparelho simulado. Tem um controle ligado neste computador? Aperte um botão dele.">This is the real program, with a simulated device. Is a controller connected to this computer? Press one of its buttons.</figcaption>
+  </figure>
+</section>
+
+<section class="does">
+  <h2 data-pt="Num lugar só, o que no Linux ficava espalhado">In one place, what Linux kept in many</h2>
+  <div class="list">
+    <article><h3 data-pt="Teste ao vivo">Live test</h3><p data-pt="Frente e costas reagem a cada botão. Barras mostram a força dos gatilhos e o curso dos analógicos, e revelam folga e desvio.">Front and back react to every button. Bars show the travel of triggers and sticks, and give away drift and slack.</p></article>
+    <article><h3 data-pt="Calibração">Calibration</h3><p data-pt="Analógicos, gatilhos e giroscópio, em três passos. O resultado fica gravado nos próprios controles.">Sticks, triggers and gyroscope, in three steps. The result is stored in the controllers themselves.</p></article>
+    <article><h3 data-pt="Luzes">Lights</h3><p data-pt="Efeito, cor, brilho e velocidade. O desenho acende junto com o aparelho.">Effect, color, brightness and speed. The drawing lights up with the device.</p></article>
+    <article><h3 data-pt="Giroscópio">Gyroscope</h3><p data-pt="Inclinação e giro de cada controle, com o desvio do sensor corrigido.">Tilt and turn of each controller, with the drift of the sensor corrected.</p></article>
+    <article><h3 data-pt="Vibração e touchpad">Vibration and touchpad</h3><p data-pt="Intensidade, vibração ao toque e sensibilidade do modo mouse.">Strength, vibration on touch and the sensitivity of the mouse mode.</p></article>
+    <article><h3 data-pt="Só o acesso necessário">Only the access it needs</h3><p data-pt="Só quem está usando o aparelho tem acesso, e só aos ajustes do modelo reconhecido. Nada usa a internet.">Only the person using the device gets access, and only to the settings of the recognized model. Nothing uses the internet.</p></article>
+  </div>
+</section>
+
+<section class="models">
+  <h2 data-pt="Cada aparelho com o seu desenho">Each device with its own drawing</h2>
+  <p data-pt="O TuxGrip reconhece o modelo e muda por inteiro: desenho, botões e ajustes. Um modelo novo é uma ficha e um desenho.">TuxGrip recognizes the model and changes as a whole: drawing, buttons and settings. A new model is one data file and one drawing.</p>
+  <table>
+    <tbody>
+      <tr><th>Lenovo Legion Go (Z1 Extreme)</th><td class="yes" data-pt="Disponível">Available</td></tr>
+      <tr><th>Lenovo Legion Go 2, Legion Go S</th><td data-pt="Planejado">Planned</td></tr>
+      <tr><th>ASUS ROG Ally, ROG Ally X</th><td data-pt="Planejado">Planned</td></tr>
+      <tr><th>Valve Steam Deck</th><td data-pt="Planejado">Planned</td></tr>
+    </tbody>
+  </table>
+  <p><a class="button" href="https://github.com/ramosbiro/tuxgrip/blob/main/CONTRIBUTING.md" data-pt="Ajudar com o meu modelo">Help with my model</a></p>
+</section>
+
+<section class="install" id="install">
+  <h2 data-pt="Instale no portátil">Install it on the handheld</h2>
+  <dl>
+    <div><dt>Bazzite</dt><dd><code>sudo rpm-ostree install ./tuxgrip-*.noarch.rpm</code><span data-pt="Reinicie depois.">Restart afterwards.</span></dd></div>
+    <div><dt>Nobara, Fedora</dt><dd><code>sudo dnf install ./tuxgrip-*.noarch.rpm</code></dd></div>
+    <div><dt>CachyOS, Arch</dt><dd><code>curl -LO https://raw.githubusercontent.com/ramosbiro/tuxgrip/main/packaging/PKGBUILD && makepkg -si</code></dd></div>
+    <div><dt>Debian, Ubuntu</dt><dd><code>sudo apt install ./tuxgrip_*_all.deb</code></dd></div>
+  </dl>
+  <p data-pt='Baixe o pacote na <a href="https://github.com/ramosbiro/tuxgrip/releases/latest">versão mais recente</a>. Os ajustes dependem do driver do Legion Go, que já vem no Bazzite e em outros sistemas para portáteis.'>Download the package from the <a href="https://github.com/ramosbiro/tuxgrip/releases/latest">latest release</a>. The settings depend on the Legion Go driver, which Bazzite and other handheld systems include.</p>
+</section>
+
+<section class="made">
+  <h2 data-pt="Com o que é feito">What it is made with</h2>
+  <p data-pt="<b>Python 3</b>, só com a biblioteca padrão, lê o controle pelo <b>hidraw</b> e grava os ajustes do driver pelo <b>sysfs</b>. Um filtro de <b>Mahony</b> transforma giroscópio e acelerômetro em orientação. A tela é <b>HTML, CSS e JavaScript</b> com desenho em <b>SVG</b>, numa janela <b>GTK 3</b> com <b>WebKitGTK</b>. O <b>polkit</b> cuida das permissões."><b>Python 3</b>, with nothing but the standard library, reads the controller through <b>hidraw</b> and writes the driver settings through <b>sysfs</b>. A <b>Mahony</b> filter turns gyroscope and accelerometer into orientation. The screen is <b>HTML, CSS and JavaScript</b> with an <b>SVG</b> drawing, in a <b>GTK 3</b> window with <b>WebKitGTK</b>. <b>polkit</b> takes care of permissions.</p>
+  <p data-pt='O significado de cada bit do controle foi aprendido com o projeto <a href="https://github.com/ShadowBlip/InputPlumber">InputPlumber</a>.'>The meaning of each bit of the controller was learned from the <a href="https://github.com/ShadowBlip/InputPlumber">InputPlumber</a> project.</p>
+</section>
+
+<section class="give" id="donate">
+  <h2 data-pt="Cada modelo novo precisa de ajuda">Every new model needs help</h2>
+  <p data-pt="O TuxGrip é gratuito. As doações serão abertas em breve e vão para aparelhos de teste. Hoje, uma estrela ou um relato do seu portátil já ajudam muito.">TuxGrip is free. Donations open soon and will go to devices for testing. Today, a star or a report from your handheld already help a lot.</p>
+  <p class="actions"><a class="button" href="https://github.com/ramosbiro/tuxgrip" data-pt="Dar uma estrela">Give it a star</a><a class="button quiet" href="https://github.com/ramosbiro/tuxgrip/issues/new/choose" data-pt="Contar como foi">Tell us how it went</a></p>
+</section>
+</main>
+<footer>
+  <p><b>TuxGrip</b> <span data-pt="é da família do">belongs to the family of</span> <a href="https://ramosbiro.github.io/tuxkeys/">TuxKeys</a>, <span data-pt="o teclado na tela, e do">the on-screen keyboard, and</span> <a href="https://ramosbiro.github.io/tuxvolt/">TuxVolt</a>, <span data-pt="que controla o hardware.">which controls the hardware.</span></p>
+  <p data-pt="Feito por Leandro Ramos. Sem vínculo com fabricantes. As marcas pertencem aos seus donos e só identificam os aparelhos.">Made by Leandro Ramos. Not affiliated with any manufacturer. Trademarks belong to their owners and only identify the devices.</p>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

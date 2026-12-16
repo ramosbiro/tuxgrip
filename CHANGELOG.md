@@ -1,0 +1,14 @@
+# Changelog
+
+This project follows [semantic versioning](https://semver.org).
+
+## 0.1.0 (2026-12-16)
+
+First public version, a beta, with the Legion Go (Z1 Extreme).
+
+- Live test on a drawing of the device, front and back.
+- Lights, vibration, touchpad and mouse sensitivity.
+- Calibration of sticks, triggers and gyroscope.
+- Gyroscope of both controllers.
+- Simulated device with `--demo`, which a controller connected to the computer can move.
+- English, Portuguese and Spanish.

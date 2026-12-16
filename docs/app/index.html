@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TuxGrip</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><h1 id="device">TuxGrip</h1><p id="status"></p></div>
+  <nav id="tabs" role="tablist">
+    <button role="tab" data-tab="live" data-t="tab_live"></button>
+    <button role="tab" data-tab="settings" data-t="tab_settings"></button>
+    <button role="tab" data-tab="gyro" data-t="tab_gyro"></button>
+    <button role="tab" data-tab="calibration" data-t="tab_calibration"></button>
+    <button role="tab" data-tab="about" data-t="tab_about"></button>
+  </nav>
+</header>
+<main>
+  <section id="live" role="tabpanel"><p class="note" id="liveNote" data-t="press_any"></p><div id="stage"></div></section>
+  <section id="settings" role="tabpanel" class="cards"></section>
+  <section id="gyro" role="tabpanel"><div class="dials" id="dials"></div><p class="row"><button class="primary" id="zero" data-t="zero"></button><span class="note" data-t="zero_note"></span></p></section>
+  <section id="calibration" role="tabpanel"><div class="cards" id="calibrations"></div><p class="note" data-t="calibration_note"></p></section>
+  <section id="about" role="tabpanel"></section>
+</main>
+<div id="toast" role="status"></div>
+<script src="texts.js"></script>
+<script src="demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
