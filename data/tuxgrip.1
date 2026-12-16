@@ -1,0 +1,22 @@
+.TH TUXGRIP 1 "2026-12-16" "TuxGrip 0.1.0" "User Commands"
+.SH NAME
+tuxgrip \- settings, live test and calibration for the controllers of Linux handhelds
+.SH SYNOPSIS
+.B tuxgrip
+[\fB\-\-browser\fR] [\fB\-\-demo\fR] [\fB\-\-doctor\fR]
+.SH OPTIONS
+.TP
+.B \-\-browser
+Open in the web browser instead of a window.
+.TP
+.B \-\-demo
+Show a simulated device. No hardware is touched.
+.TP
+.B \-\-doctor
+Print what a bug report needs: model, driver and missing settings.
+.SH SECURITY
+The page is served to this computer only, under a random address. Settings that
+belong to root go through polkit and a helper that accepts nothing but the
+settings listed for the detected model.
+.SH REPORTING BUGS
+https://github.com/ramosbiro/tuxgrip/issues

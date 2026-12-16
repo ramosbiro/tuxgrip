@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=TuxGrip
+GenericName=Handheld Controllers
+GenericName[pt]=Controles do portátil
+GenericName[es]=Mandos del portátil
+Comment=Settings, live test and calibration for the controllers of Linux handhelds
+Comment[pt]=Ajustes, teste ao vivo e calibração dos controles de portáteis com Linux
+Comment[es]=Ajustes, prueba en vivo y calibración de los mandos de portátiles con Linux
+Exec=tuxgrip
+Icon=io.github.ramosbiro.TuxGrip
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=controller;gamepad;joystick;handheld;gyro;calibration;rgb;controle;

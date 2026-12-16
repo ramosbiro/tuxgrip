@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ramosbiro.TuxGrip</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>TuxGrip</name>
+  <summary>Set up and test the controllers of Linux handhelds</summary>
+  <summary xml:lang="pt">Ajuste e teste os controles de portáteis com Linux</summary>
+  <summary xml:lang="es">Ajusta y prueba los mandos de portátiles con Linux</summary>
+  <description>
+    <p>TuxGrip shows a drawing of your own handheld, front and back, that reacts to every button, stick and trigger.</p>
+    <ul>
+      <li>Lights, vibration, touchpad and mouse sensitivity in one place.</li>
+      <li>Calibration of sticks, triggers and gyroscope, stored in the controllers.</li>
+      <li>Gyroscope of both controllers, live.</li>
+    </ul>
+    <p>The first supported device is the Legion Go. More will follow.</p>
+  </description>
+  <launchable type="desktop-id">io.github.ramosbiro.TuxGrip.desktop</launchable>
+  <url type="homepage">https://ramosbiro.github.io/tuxgrip/</url>
+  <url type="bugtracker">https://github.com/ramosbiro/tuxgrip/issues</url>
+  <url type="vcs-browser">https://github.com/ramosbiro/tuxgrip</url>
+  <developer id="io.github.ramosbiro"><name>Leandro Ramos</name></developer>
+  <branding><color type="primary" scheme_preference="dark">#40152f</color><color type="primary" scheme_preference="light">#ff9270</color></branding>
+  <screenshots><screenshot type="default"><image>https://ramosbiro.github.io/tuxgrip/shots/live.png</image><caption>The live test</caption></screenshot></screenshots>
+  <supports><control>pointing</control><control>touch</control></supports>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="0.1.0" date="2026-12-16"><description><p>First public version, with the Legion Go.</p></description></release></releases>
+</component>
