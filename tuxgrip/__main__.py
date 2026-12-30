@@ -6,6 +6,21 @@ import webbrowser
 from . import APP_ID, __version__, devices, server
 
 
+def fit(window, width, height):
+    """The window never opens larger than the screen: what does not fit, with its title and the bar of the desktop, opens
+    maximized, that is the size the desktop itself knows."""
+    from gi.repository import Gdk
+    display = Gdk.Display.get_default()
+    screens = [display.get_monitor(i).get_geometry() for i in range(display.get_n_monitors())] if display else []
+    if screens:
+        screen = min(screens, key=lambda one: one.width * one.height)
+        most = screen.width - 24, screen.height - 110
+        if width > most[0] or height > most[1]:
+            window.maximize()
+        width, height = min(width, most[0]), min(height, most[1])
+    window.set_default_size(width, height)
+
+
 def _window(address):
     """A window of our own when WebKitGTK is around. Returns False when it is not."""
     try:
@@ -22,7 +37,8 @@ def _window(address):
         if windows:
             windows[0].present()
             return
-        window = Gtk.ApplicationWindow(application=application, title="TuxGrip", icon_name=APP_ID, default_width=1180, default_height=760)
+        window = Gtk.ApplicationWindow(application=application, title="TuxGrip", icon_name=APP_ID)
+        fit(window, 1180, 760)
         view = WebKit2.WebView()
         view.get_settings().set_enable_developer_extras(False)
 

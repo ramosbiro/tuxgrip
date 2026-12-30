@@ -2,6 +2,10 @@
 
 This project follows [semantic versioning](https://semver.org).
 
+## 0.1.1 (2026-12-29)
+
+- The window never opens larger than the screen.
+
 ## 0.1.0 (2026-12-16)
 
 First public version, a beta, with the Legion Go (Z1 Extreme).
