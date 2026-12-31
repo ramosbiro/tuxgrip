@@ -25,5 +25,5 @@
   <screenshots><screenshot type="default"><image>https://ramosbiro.github.io/tuxgrip/shots/live.png</image><caption>The live test</caption></screenshot></screenshots>
   <supports><control>pointing</control><control>touch</control></supports>
   <content_rating type="oars-1.1"/>
-  <releases><release version="0.1.1" date="2026-12-29"/><release version="0.1.0" date="2026-12-16"><description><p>First public version, with the Legion Go.</p></description></release></releases>
+  <releases><release version="0.1.2" date="2026-12-31"/><release version="0.1.1" date="2026-12-29"/><release version="0.1.0" date="2026-12-16"><description><p>First public version, with the Legion Go.</p></description></release></releases>
 </component>

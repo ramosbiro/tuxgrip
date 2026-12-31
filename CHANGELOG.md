@@ -2,6 +2,10 @@
 
 This project follows [semantic versioning](https://semver.org).
 
+## 0.1.2 (2026-12-31)
+
+- Clearer wording in Portuguese.
+
 ## 0.1.1 (2026-12-29)
 
 - The window never opens larger than the screen.
