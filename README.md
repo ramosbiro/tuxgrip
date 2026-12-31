@@ -51,6 +51,9 @@ The meaning of each bit of the controller and the scale of the gyroscope were le
 
 [TuxKeys](https://github.com/ramosbiro/tuxkeys) is the on-screen keyboard, [TuxVolt](https://github.com/ramosbiro/tuxvolt) controls the hardware.
 
+## Support
+This project is made by one person, in free time, and it is free, with no ads and no accounts. If it was useful to you, your support, of any amount, helps the work to go on. **[Support](https://ramosbiro.github.io/apoio/?lang=en)** (Pix, for Brazilian banks). A star or a report also helps.
+
 ## License
 
 [GPL-3.0-or-later](LICENSE). Not affiliated with any manufacturer. Trademarks belong to their owners and only identify the devices.
