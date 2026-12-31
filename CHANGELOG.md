@@ -2,6 +2,10 @@
 
 This project follows [semantic versioning](https://semver.org).
 
+## 0.2.0 (2026-12-31)
+
+- New name: TuxGrip is now TuxJoy. The new package takes the place of the old one; the command is `tuxjoy`.
+
 ## 0.1.2 (2026-12-31)
 
 - Clearer wording in Portuguese.

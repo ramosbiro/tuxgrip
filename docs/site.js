@@ -2,7 +2,7 @@ const app = document.getElementById('app'), button = document.querySelector('.la
 let tongue = 'en'
 function speak(pt, to) {
   document.documentElement.lang = pt ? 'pt-BR' : 'en'; tongue = to ?? (pt ? 'pt' : 'en'); button.textContent = pt ? 'EN' : 'PT'; button.ariaLabel = pt ? 'English' : 'Português'
-  document.title = pt ? 'TuxGrip: os controles do seu portátil com Linux' : 'TuxGrip: the controllers of your Linux handheld'
+  document.title = pt ? 'TuxJoy: os controles do seu portátil com Linux' : 'TuxJoy: the controllers of your Linux handheld'
   for (const e of document.querySelectorAll('[data-pt]')) { e.dataset.en ??= e.innerHTML; e.innerHTML = pt ? e.dataset.pt : e.dataset.en }
   show()
 }
@@ -13,5 +13,5 @@ button.onclick = () => { speak(pt = !pt); history.replaceState(null, '', pt ? '?
 // browsers only tell the page in front about controllers: after a press, hand the focus to the program
 addEventListener('gamepadconnected', () => app.contentWindow.focus())
 // the other languages, with the flags; without them the button above goes on
-import('/idiomas/vida.js?v=2').then(m => m.page(button, new URL('textos.js?v=1', document.baseURI).href, (k, say) => { speak(k === 'pt', k === 'es' ? k : undefined); if (k !== 'pt') document.title = say('TuxGrip: the controllers of your Linux handheld') },
+import('/idiomas/vida.js?v=2').then(m => m.page(button, new URL('textos.js?v=2', document.baseURI).href, (k, say) => { speak(k === 'pt', k === 'es' ? k : undefined); if (k !== 'pt') document.title = say('TuxJoy: the controllers of your Linux handheld') },
   { cards: '.list article, .gift', leads: '.does > h2, .models > h2, .install > h2, .made > h2' })).catch(() => {})

@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN" "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
 <policyconfig>
-  <vendor>TuxGrip</vendor>
-  <vendor_url>https://ramosbiro.github.io/tuxgrip/</vendor_url>
-  <action id="io.github.ramosbiro.tuxgrip.controller">
+  <vendor>TuxJoy</vendor>
+  <vendor_url>https://ramosbiro.github.io/tuxjoy/</vendor_url>
+  <action id="io.github.ramosbiro.tuxjoy.controller">
     <description>Read and set up the built-in controllers</description>
     <description xml:lang="pt_BR">Ler e ajustar os controles embutidos</description>
     <message>Authentication is required to set up the built-in controllers</message>
     <message xml:lang="pt_BR">É preciso se autenticar para ajustar os controles embutidos</message>
-    <icon_name>io.github.ramosbiro.TuxGrip</icon_name>
+    <icon_name>io.github.ramosbiro.TuxJoy</icon_name>
     <defaults>
       <allow_any>no</allow_any>
       <allow_inactive>no</allow_inactive>
       <allow_active>yes</allow_active>
     </defaults>
-    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/tuxgrip-helper</annotate>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/tuxjoy-helper</annotate>
   </action>
 </policyconfig>

@@ -1,14 +1,17 @@
 # Maintainer: Leandro Ramos
-pkgname=tuxgrip
-pkgver=0.1.2
+pkgname=tuxjoy
+pkgver=0.2.0
 pkgrel=1
 pkgdesc="Set up and test the controllers of Linux handhelds"
 arch=(any)
-url="https://ramosbiro.github.io/tuxgrip/"
+url="https://ramosbiro.github.io/tuxjoy/"
 license=(GPL-3.0-or-later)
+replaces=(tuxgrip)
+conflicts=(tuxgrip)
+provides=(tuxgrip)
 depends=(python polkit)
 optdepends=('python-gobject: own window' 'gtk3: own window' 'webkit2gtk-4.1: own window')
-source=("$pkgname-$pkgver.tar.gz::https://github.com/ramosbiro/tuxgrip/archive/v$pkgver.tar.gz")
+source=("$pkgname-$pkgver.tar.gz::https://github.com/ramosbiro/tuxjoy/archive/v$pkgver.tar.gz")
 sha256sums=(SKIP)
 
 check() {

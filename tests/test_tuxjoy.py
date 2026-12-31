@@ -7,8 +7,8 @@ import tempfile
 import unittest
 from unittest import mock
 
-from tuxgrip import devices, legion_go, server, settings
-from tuxgrip.orientation import Orientation
+from tuxjoy import devices, legion_go, server, settings
+from tuxjoy.orientation import Orientation
 
 
 def fake_tree(folder, profile):

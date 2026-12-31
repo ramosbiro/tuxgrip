@@ -1,4 +1,4 @@
-// A simulated device: for trying TuxGrip without one, for developing, and for the website.
+// A simulated device: for trying TuxJoy without one, for developing, and for the website.
 // A controller connected to this computer moves the drawing.
 const DEMO = new URLSearchParams(location.search).get('demo')
 const simulated = {

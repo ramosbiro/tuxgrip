@@ -37,7 +37,7 @@ def _window(address):
         if windows:
             windows[0].present()
             return
-        window = Gtk.ApplicationWindow(application=application, title="TuxGrip", icon_name=APP_ID)
+        window = Gtk.ApplicationWindow(application=application, title="TuxJoy", icon_name=APP_ID)
         fit(window, 1180, 760)
         view = WebKit2.WebView()
         view.get_settings().set_enable_developer_extras(False)
@@ -61,16 +61,16 @@ def _window(address):
 
 
 def main():
-    parser = argparse.ArgumentParser(prog="tuxgrip", description="Settings, live test and calibration for the controllers of Linux handhelds.")
+    parser = argparse.ArgumentParser(prog="tuxjoy", description="Settings, live test and calibration for the controllers of Linux handhelds.")
     parser.add_argument("--browser", action="store_true", help="open in the web browser instead of a window")
     parser.add_argument("--demo", metavar="MODEL", nargs="?", const="legion-go", help="show a simulated device")
     parser.add_argument("--doctor", action="store_true", help="print what a bug report needs")
-    parser.add_argument("--version", action="version", version=f"TuxGrip {__version__}")
+    parser.add_argument("--version", action="version", version=f"TuxJoy {__version__}")
     options = parser.parse_args()
     profile = devices.detect()
     if options.doctor:
         from . import settings
-        print(f"TuxGrip {__version__}")
+        print(f"TuxJoy {__version__}")
         for key, value in devices.computer().items():
             print(f"{key:16} {value}")
         print(f"{'profile':16} {profile['id'] if profile else 'none: this model is not supported yet'}")

@@ -1,10 +1,10 @@
-# TuxGrip: how it is made
+# TuxJoy: how it is made
 
 [Português](TECNOLOGIA.md) · [Back to the README](README.md)
 
-TuxGrip tests, sets up and calibrates the built-in controllers of Linux gaming handhelds, on a drawing of the device itself. The hard part is that the raw input reports and the driver settings belong to root, while the interface is a web page. The project joins the two without giving the page, or the program that serves it, any administrator power beyond a closed list of settings.
+TuxJoy tests, sets up and calibrates the built-in controllers of Linux gaming handhelds, on a drawing of the device itself. The hard part is that the raw input reports and the driver settings belong to root, while the interface is a web page. The project joins the two without giving the page, or the program that serves it, any administrator power beyond a closed list of settings.
 
-This document describes version 0.1.2, a beta.
+This document describes version 0.2.0, a beta.
 
 ## Stack
 
@@ -43,35 +43,35 @@ There are two processes. The first runs as the user: it serves the page, decodes
 ## Engineering decisions
 
 **1. The privileged helper never accepts a path.**
-Problem: a root program that receives "write this value to this file" is a way to write anywhere. Solution: [`helper.py`](tuxgrip/helper.py) accepts only `read` or `set NAME VALUE`. Paths, names and accepted values come from the installed profile, chosen by the model that the firmware reports. Consequence: the caller can only ask for what the profile already allows. The installed files belong to root, so there is no installation mode in the home folder.
+Problem: a root program that receives "write this value to this file" is a way to write anywhere. Solution: [`helper.py`](tuxjoy/helper.py) accepts only `read` or `set NAME VALUE`. Paths, names and accepted values come from the installed profile, chosen by the model that the firmware reports. Consequence: the caller can only ask for what the profile already allows. The installed files belong to root, so there is no installation mode in the home folder.
 
 **2. The same validation on both sides.**
-Problem: checking only in the interface protects nothing, and two sets of rules drift apart. Solution: [`settings.py`](tuxgrip/settings.py) is used by the server and by the helper. It knows five types: switch, choice, range, color and calibration. For choices, the accepted list is read from the driver at that moment. Consequence: an invalid value is refused before the privilege request and again after it.
+Problem: checking only in the interface protects nothing, and two sets of rules drift apart. Solution: [`settings.py`](tuxjoy/settings.py) is used by the server and by the helper. It knows five types: switch, choice, range, color and calibration. For choices, the accepted list is read from the driver at that moment. Consequence: an invalid value is refused before the privilege request and again after it.
 
 **3. A new device is data, not code.**
-Problem: each handheld has other buttons, drivers and settings. Solution: a [JSON profile](tuxgrip/devices/legion-go.json) and an SVG drawing describe the model. In the SVG, each button carries the name used by the reader. Consequence: a model that uses a known report format needs no change in the program. A new format needs one [reader module](tuxgrip/legion_go.py).
+Problem: each handheld has other buttons, drivers and settings. Solution: a [JSON profile](tuxjoy/devices/legion-go.json) and an SVG drawing describe the model. In the SVG, each button carries the name used by the reader. Consequence: a model that uses a known report format needs no change in the program. A new format needs one [reader module](tuxjoy/legion_go.py).
 
 **4. The process of root ends by itself.**
 Problem: the program runs as the user and cannot stop a process of root when the window closes. Solution: the helper watches its own output and leaves when nobody reads it any more. Consequence: no privileged process is left behind, and no extra permission is needed to stop it.
 
 **5. Buttons at once, sensors at 60 Hz.**
-Problem: the motion sensors change in every report, and sending all of them would flood the page. Solution: [`server.py`](tuxgrip/server.py) compares the event without the gyroscope. A change in a button, stick or trigger is sent immediately; when only the sensors changed, the limit is 60 updates per second. Consequence: quick presses are not lost and the page has less to draw.
+Problem: the motion sensors change in every report, and sending all of them would flood the page. Solution: [`server.py`](tuxjoy/server.py) compares the event without the gyroscope. A change in a button, stick or trigger is sent immediately; when only the sensors changed, the limit is 60 updates per second. Consequence: quick presses are not lost and the page has less to draw.
 
 **6. Corrections taken from how the hardware behaves.**
 Problem: a trigger pressed to the end moves the stick beside it a little, and the wheel may send an echo in the opposite direction. Solution: the reader ignores small stick movements while the trigger is pressed, and counts only the first value of the wheel after a rest. Consequence: the live test shows what the person did. Each case has a test.
 
 **7. Orientation that does not drift at rest.**
-Problem: a gyroscope alone accumulates error. Solution: [`orientation.py`](tuxgrip/orientation.py) measures the drift during the first 0.8 s at rest and refines it at each new rest. The accelerometer corrects the tilt, except while the device is shaken. Consequence: an automated test turns the simulated sensor by 90 degrees and accepts an error of up to 1.5 degrees.
+Problem: a gyroscope alone accumulates error. Solution: [`orientation.py`](tuxjoy/orientation.py) measures the drift during the first 0.8 s at rest and refines it at each new rest. The accelerometer corrects the tilt, except while the device is shaken. Consequence: an automated test turns the simulated sensor by 90 degrees and accepts an error of up to 1.5 degrees.
 
 ## Numbers
 
-Measured in the repository at version 0.1.2.
+Measured in the repository at version 0.2.0.
 
 | What was counted | Value |
 |---|---|
-| Python modules in `tuxgrip/` | 8 |
-| Lines of Python in `tuxgrip/` | 556 |
-| Lines of JavaScript, HTML and CSS in `tuxgrip/web/` | 356 |
+| Python modules in `tuxjoy/` | 8 |
+| Lines of Python in `tuxjoy/` | 556 |
+| Lines of JavaScript, HTML and CSS in `tuxjoy/web/` | 356 |
 | Automated tests executed by `make check` | 15 |
 | Settings described in the Legion Go profile | 20 |
 | Interface languages | 3 |
@@ -82,7 +82,7 @@ Measured in the repository at version 0.1.2.
 - The tests use a driver made of ordinary files and artificial reports. They cover detection, accepted and refused values, decoding, orientation, the access token and the event stream.
 - The CI runs the tests on Python 3.10, 3.12 and 3.14, and checks that the page on the website is the same as the one in the program.
 - A version tag builds the deb and rpm packages and publishes them with a `SHA256SUMS` file and the notes of the changelog.
-- `tuxgrip --demo` simulates the device in the page, and `tuxgrip --doctor` prints the data needed for a report.
+- `tuxjoy --demo` simulates the device in the page, and `tuxjoy --doctor` prints the data needed for a report.
 - There is no automatic update: new versions are installed by hand.
 
 ## Privacy and security
@@ -105,7 +105,7 @@ See [SECURITY.md](SECURITY.md) for the policy and the way to report a problem.
 
 ## License and credits
 
-- TuxGrip: [GPL-3.0-or-later](LICENSE).
+- TuxJoy: [GPL-3.0-or-later](LICENSE).
 - [InputPlumber](https://github.com/ShadowBlip/InputPlumber) (GPL-3.0, as noted in the source): the meaning of the bits of the report and the scale of the gyroscope were learned from it. The code here is a separate implementation.
 - GTK 3, WebKitGTK, PyGObject and polkit are used from the system and are not distributed with the project.
 - The website uses the Unbounded and Instrument Sans fonts, [SIL Open Font License 1.1](docs/fontes). The program itself includes no font.

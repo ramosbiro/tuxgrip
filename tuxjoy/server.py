@@ -15,13 +15,13 @@ from . import __version__, devices, legion_go, settings
 WEB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "web")
 TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml"}
 READERS = {"legion_go": legion_go}
-HELPER = "/usr/libexec/tuxgrip-helper"
+HELPER = "/usr/libexec/tuxjoy-helper"
 RATE = 1 / 60   # seconds between updates of the page when only the sensors changed
 
 
 def helper_command(*arguments):
     if os.geteuid() == 0:
-        return [sys.executable, "-m", "tuxgrip.helper", *arguments]
+        return [sys.executable, "-m", "tuxjoy.helper", *arguments]
     return ["pkexec", HELPER, *arguments]
 
 

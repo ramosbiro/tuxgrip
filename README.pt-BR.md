@@ -1,9 +1,9 @@
-<p align="center"><img src="data/io.github.ramosbiro.TuxGrip.svg" width="96" alt=""></p>
-<h1 align="center">TuxGrip</h1>
+<p align="center"><img src="data/io.github.ramosbiro.TuxJoy.svg" width="96" alt=""></p>
+<h1 align="center">TuxJoy</h1>
 <p align="center">Os controles do seu portátil com Linux: teste ao vivo, ajustes e calibração, no desenho do seu próprio aparelho.<br>
-<a href="https://ramosbiro.github.io/tuxgrip/?lang=pt">Experimente no navegador</a> · <a href="https://github.com/ramosbiro/tuxgrip/releases/latest">Baixar</a> · <a href="README.md">English</a></p>
+<a href="https://ramosbiro.github.io/tuxjoy/?lang=pt">Experimente no navegador</a> · <a href="https://github.com/ramosbiro/tuxjoy/releases/latest">Baixar</a> · <a href="README.md">English</a></p>
 
-![TuxGrip com o Legion Go](docs/shots/live.png)
+![TuxJoy com o Legion Go](docs/shots/live.png)
 
 - **Teste ao vivo.** Frente e costas reagem a cada botão; barras mostram o curso dos gatilhos e analógicos.
 - **Calibração** de analógicos, gatilhos e giroscópio, gravada nos próprios controles.
@@ -19,20 +19,20 @@
 | Lenovo Legion Go (Z1 Extreme) | beta: [o que já foi testado](docs/TESTED.md) |
 | Legion Go 2, Legion Go S, ROG Ally, ROG Ally X, Steam Deck | planejados |
 
-O TuxGrip muda por inteiro conforme o aparelho: desenho, botões e ajustes. Um modelo novo é [uma ficha e um desenho](CONTRIBUTING.md#add-a-device).
+O TuxJoy muda por inteiro conforme o aparelho: desenho, botões e ajustes. Um modelo novo é [uma ficha e um desenho](CONTRIBUTING.md#add-a-device).
 
-Os ajustes dependem do driver do Legion Go do kernel OGC, presente no Bazzite e em outros sistemas para portáteis. `tuxgrip --doctor` diz se o seu tem.
+Os ajustes dependem do driver do Legion Go do kernel OGC, presente no Bazzite e em outros sistemas para portáteis. `tuxjoy --doctor` diz se o seu tem.
 
 ## Instalar
 
 | Sistema | Comando |
 |---|---|
-| Bazzite | `sudo rpm-ostree install ./tuxgrip-*.noarch.rpm` e reinicie |
-| Nobara, Fedora | `sudo dnf install ./tuxgrip-*.noarch.rpm` |
+| Bazzite | `sudo rpm-ostree install ./tuxjoy-*.noarch.rpm` e reinicie |
+| Nobara, Fedora | `sudo dnf install ./tuxjoy-*.noarch.rpm` |
 | CachyOS, Arch | `makepkg -si` com [este PKGBUILD](packaging/PKGBUILD) |
-| Debian, Ubuntu | `sudo apt install ./tuxgrip_*_all.deb` |
+| Debian, Ubuntu | `sudo apt install ./tuxjoy_*_all.deb` |
 
-Sem o aparelho por perto? `tuxgrip --demo` simula um.
+Sem o aparelho por perto? `tuxjoy --demo` simula um.
 
 ## Feito com
 

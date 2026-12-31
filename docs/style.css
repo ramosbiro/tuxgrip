@@ -1,4 +1,4 @@
-/* TuxGrip: a technical drawing on plum paper; the program itself is the picture */
+/* TuxJoy: a technical drawing on plum paper; the program itself is the picture */
 @font-face{font-family:Unbounded;font-weight:300 700;font-display:swap;src:url(fontes/unbounded.woff2) format("woff2")}
 @font-face{font-family:Instrument;font-weight:400 700;font-display:swap;src:url(fontes/instrument.woff2) format("woff2")}
 :root{--plum:#40152f;--deep:#2a0c1e;--rim:#7a3a5f;--coral:#ff9270;--cream:#fbf3f0;--soft:#dcbccb;--ink:#34111f}

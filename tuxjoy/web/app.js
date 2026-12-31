@@ -4,7 +4,7 @@ const make = (tag, attributes = {}, ...children) => {
   for (const [name, value] of Object.entries(attributes)) name.startsWith('on') ? element.addEventListener(name.slice(2), value) : element.setAttribute(name, value)
   element.append(...children); return element
 }
-const TOKEN = location.hash.slice(1), SITE = 'https://ramosbiro.github.io/tuxgrip/', CODE = 'https://github.com/ramosbiro/tuxgrip'
+const TOKEN = location.hash.slice(1), SITE = 'https://ramosbiro.github.io/tuxjoy/', CODE = 'https://github.com/ramosbiro/tuxjoy'
 
 // ---- the computer side -------------------------------------------------------
 async function call(path, body) {
@@ -149,7 +149,7 @@ function drawCalibration() {
 // ---- about, and devices we do not know -------------------------------------------
 function drawAbout() {
   const links = [[t('donate') + ' ♥', SITE + '#donate', 'primary'], [t('website'), SITE, 'chip'], [t('code'), CODE, 'chip'], [t('report'), CODE + '/issues/new/choose', 'chip']]
-  $('about').replaceChildren(make('h2', {}, `TuxGrip ${state.version}`), make('p', {}, t('about_text')), make('p', { class: 'row' }, ...links.map(([text, href, kind]) => make('a', { class: kind, href, target: '_blank', rel: 'noopener' }, text))), make('p', { class: 'note' }, t('license')))
+  $('about').replaceChildren(make('h2', {}, `TuxJoy ${state.version}`), make('p', {}, t('about_text')), make('p', { class: 'row' }, ...links.map(([text, href, kind]) => make('a', { class: kind, href, target: '_blank', rel: 'noopener' }, text))), make('p', { class: 'note' }, t('license')))
 }
 function drawUnknown() {
   const c = state.computer, title = encodeURIComponent(`Support ${c.sys_vendor} ${c.product_version || c.product_name}`), body = encodeURIComponent(Object.entries(c).map(([k, v]) => `${k}: ${v}`).join('\n'))

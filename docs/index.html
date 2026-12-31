@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TuxGrip: the controllers of your Linux handheld</title>
+<title>TuxJoy: the controllers of your Linux handheld</title>
 <meta name="description" content="Live test, lights, vibration and calibration for the controllers of Linux handhelds, on a drawing of your own device. Free and open source. Starts with the Legion Go.">
-<link rel="canonical" href="https://ramosbiro.github.io/tuxgrip/">
-<meta property="og:title" content="TuxGrip: the controllers of your Linux handheld">
+<link rel="canonical" href="https://ramosbiro.github.io/tuxjoy/">
+<meta property="og:title" content="TuxJoy: the controllers of your Linux handheld">
 <meta property="og:description" content="Test, set up and calibrate, on a drawing of your own device. Try it in the page.">
-<meta property="og:image" content="https://ramosbiro.github.io/tuxgrip/cover.jpg">
-<meta property="og:url" content="https://ramosbiro.github.io/tuxgrip/">
+<meta property="og:image" content="https://ramosbiro.github.io/tuxjoy/cover.jpg">
+<meta property="og:url" content="https://ramosbiro.github.io/tuxjoy/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#40152f">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -18,18 +18,18 @@
 </head>
 <body>
 <header>
-  <a class="brand" href="#top"><img src="icon.svg" alt="" width="38" height="38">TuxGrip</a>
-  <nav><button class="lang" type="button">PT</button><a class="button quiet" href="https://github.com/ramosbiro/tuxgrip">GitHub</a></nav>
+  <a class="brand" href="#top"><img src="icon.svg" alt="" width="38" height="38">TuxJoy</a>
+  <nav><button class="lang" type="button">PT</button><a class="button quiet" href="https://github.com/ramosbiro/tuxjoy">GitHub</a></nav>
 </header>
 <main>
 <section id="top">
   <h1 data-pt="Seu portátil, desenhado e sob controle">Your handheld, drawn and under control</h1>
   <div class="lead">
     <p data-pt="Teste cada botão, ajuste luzes e vibração e calibre os controles, no desenho do seu próprio aparelho. Começa pelo Legion Go, no Linux.">Test every button, set up lights and vibration and calibrate the controllers, on a drawing of your own device. It starts with the Legion Go, on Linux.</p>
-    <p class="actions"><a class="button" href="#install" data-pt="Instalar">Install</a><a class="button quiet" href="https://github.com/ramosbiro/tuxgrip/releases/latest" data-pt="Baixar">Download</a><a class="help" href="https://ramosbiro.github.io/apoio/"><svg class="heart" width="20" height="18" viewBox="0 0 200 184" aria-hidden="true"><path d="M100 176C40 136 8 104 8 62C8 32 30 12 56 12C76 12 92 22 100 40C108 22 124 12 144 12C170 12 192 32 192 62C192 104 160 136 100 176Z"/></svg><span data-pt="Apoiar">Support</span></a></p>
+    <p class="actions"><a class="button" href="#install" data-pt="Instalar">Install</a><a class="button quiet" href="https://github.com/ramosbiro/tuxjoy/releases/latest" data-pt="Baixar">Download</a><a class="help" href="https://ramosbiro.github.io/apoio/"><svg class="heart" width="20" height="18" viewBox="0 0 200 184" aria-hidden="true"><path d="M100 176C40 136 8 104 8 62C8 32 30 12 56 12C76 12 92 22 100 40C108 22 124 12 144 12C170 12 192 32 192 62C192 104 160 136 100 176Z"/></svg><span data-pt="Apoiar">Support</span></a></p>
   </div>
   <figure>
-    <iframe id="app" title="TuxGrip" loading="lazy"></iframe>
+    <iframe id="app" title="TuxJoy" loading="lazy"></iframe>
     <figcaption data-pt="É o programa de verdade, com um aparelho simulado. Tem um controle ligado neste computador? Aperte um botão dele.">This is the real program, with a simulated device. Is a controller connected to this computer? Press one of its buttons.</figcaption>
   </figure>
 </section>
@@ -48,7 +48,7 @@
 
 <section class="models">
   <h2 data-pt="Cada aparelho com o seu desenho">Each device with its own drawing</h2>
-  <p data-pt="O TuxGrip reconhece o modelo e muda por inteiro: desenho, botões e ajustes. Um modelo novo é uma ficha e um desenho.">TuxGrip recognizes the model and changes as a whole: drawing, buttons and settings. A new model is one data file and one drawing.</p>
+  <p data-pt="O TuxJoy reconhece o modelo e muda por inteiro: desenho, botões e ajustes. Um modelo novo é uma ficha e um desenho.">TuxJoy recognizes the model and changes as a whole: drawing, buttons and settings. A new model is one data file and one drawing.</p>
   <table>
     <tbody>
       <tr><th>Lenovo Legion Go (Z1 Extreme)</th><td class="yes" data-pt="Disponível">Available</td></tr>
@@ -57,18 +57,18 @@
       <tr><th>Valve Steam Deck</th><td data-pt="Planejado">Planned</td></tr>
     </tbody>
   </table>
-  <p><a class="button" href="https://github.com/ramosbiro/tuxgrip/blob/main/CONTRIBUTING.md" data-pt="Ajudar com o meu modelo">Help with my model</a></p>
+  <p><a class="button" href="https://github.com/ramosbiro/tuxjoy/blob/main/CONTRIBUTING.md" data-pt="Ajudar com o meu modelo">Help with my model</a></p>
 </section>
 
 <section class="install" id="install">
   <h2 data-pt="Instale no portátil">Install it on the handheld</h2>
   <dl>
-    <div><dt>Bazzite</dt><dd><code>sudo rpm-ostree install ./tuxgrip-*.noarch.rpm</code><span data-pt="Reinicie depois.">Restart afterwards.</span></dd></div>
-    <div><dt>Nobara, Fedora</dt><dd><code>sudo dnf install ./tuxgrip-*.noarch.rpm</code></dd></div>
-    <div><dt>CachyOS, Arch</dt><dd><code>curl -LO https://raw.githubusercontent.com/ramosbiro/tuxgrip/main/packaging/PKGBUILD && makepkg -si</code></dd></div>
-    <div><dt>Debian, Ubuntu</dt><dd><code>sudo apt install ./tuxgrip_*_all.deb</code></dd></div>
+    <div><dt>Bazzite</dt><dd><code>sudo rpm-ostree install ./tuxjoy-*.noarch.rpm</code><span data-pt="Reinicie depois.">Restart afterwards.</span></dd></div>
+    <div><dt>Nobara, Fedora</dt><dd><code>sudo dnf install ./tuxjoy-*.noarch.rpm</code></dd></div>
+    <div><dt>CachyOS, Arch</dt><dd><code>curl -LO https://raw.githubusercontent.com/ramosbiro/tuxjoy/main/packaging/PKGBUILD && makepkg -si</code></dd></div>
+    <div><dt>Debian, Ubuntu</dt><dd><code>sudo apt install ./tuxjoy_*_all.deb</code></dd></div>
   </dl>
-  <p data-pt='Baixe o pacote na <a href="https://github.com/ramosbiro/tuxgrip/releases/latest">versão mais recente</a>. Os ajustes dependem do driver do Legion Go, que já vem no Bazzite e em outros sistemas para portáteis.'>Download the package from the <a href="https://github.com/ramosbiro/tuxgrip/releases/latest">latest release</a>. The settings depend on the Legion Go driver, which Bazzite and other handheld systems include.</p>
+  <p data-pt='Baixe o pacote na <a href="https://github.com/ramosbiro/tuxjoy/releases/latest">versão mais recente</a>. Os ajustes dependem do driver do Legion Go, que já vem no Bazzite e em outros sistemas para portáteis.'>Download the package from the <a href="https://github.com/ramosbiro/tuxjoy/releases/latest">latest release</a>. The settings depend on the Legion Go driver, which Bazzite and other handheld systems include.</p>
 </section>
 
 <section class="made">
@@ -79,14 +79,14 @@
 
 <section class="give" id="donate"><div class="gift"><div>
   <h2 data-pt="Cada modelo novo precisa de ajuda">Every new model needs help</h2>
-  <p data-pt="O TuxGrip é gratuito. O apoio é voluntário, de qualquer valor, e ajuda a testar mais aparelhos. Uma estrela ou um relato do seu portátil já ajudam muito.">TuxGrip is free. Support is voluntary, of any amount, and helps to test more devices. A star or a report from your handheld already help a lot.</p>
-  <p class="actions"><a class="help" href="https://ramosbiro.github.io/apoio/"><svg class="heart" width="20" height="18" viewBox="0 0 200 184" aria-hidden="true"><path d="M100 176C40 136 8 104 8 62C8 32 30 12 56 12C76 12 92 22 100 40C108 22 124 12 144 12C170 12 192 32 192 62C192 104 160 136 100 176Z"/></svg><span data-pt="Apoiar">Support</span></a><a class="button quiet" href="https://github.com/ramosbiro/tuxgrip" data-pt="Dar uma estrela">Give it a star</a><a class="button quiet" href="https://github.com/ramosbiro/tuxgrip/issues/new/choose" data-pt="Contar como foi">Tell us how it went</a></p>
+  <p data-pt="O TuxJoy é gratuito. O apoio é voluntário, de qualquer valor, e ajuda a testar mais aparelhos. Uma estrela ou um relato do seu portátil já ajudam muito.">TuxJoy is free. Support is voluntary, of any amount, and helps to test more devices. A star or a report from your handheld already help a lot.</p>
+  <p class="actions"><a class="help" href="https://ramosbiro.github.io/apoio/"><svg class="heart" width="20" height="18" viewBox="0 0 200 184" aria-hidden="true"><path d="M100 176C40 136 8 104 8 62C8 32 30 12 56 12C76 12 92 22 100 40C108 22 124 12 144 12C170 12 192 32 192 62C192 104 160 136 100 176Z"/></svg><span data-pt="Apoiar">Support</span></a><a class="button quiet" href="https://github.com/ramosbiro/tuxjoy" data-pt="Dar uma estrela">Give it a star</a><a class="button quiet" href="https://github.com/ramosbiro/tuxjoy/issues/new/choose" data-pt="Contar como foi">Tell us how it went</a></p>
   </div>
   <div class="gift-heart" aria-hidden="true"><svg class="heart" width="300" height="276" viewBox="0 0 200 184" aria-hidden="true"><path d="M100 176C40 136 8 104 8 62C8 32 30 12 56 12C76 12 92 22 100 40C108 22 124 12 144 12C170 12 192 32 192 62C192 104 160 136 100 176Z"/></svg><img src="icon.svg" alt="" width="112" height="112" loading="lazy"></div>
 </div></section>
 </main>
 <footer>
-  <p><b>TuxGrip</b> <span data-pt="é da família do">belongs to the family of</span> <a href="https://ramosbiro.github.io/tuxkeys/">TuxKeys</a>, <span data-pt="o teclado na tela, do">the on-screen keyboard,</span> <a href="https://ramosbiro.github.io/tuxvolt/">TuxVolt</a>, <span data-pt="que controla o hardware, e do">which controls the hardware, and</span> <a href="https://ramosbiro.github.io/tuxgrid/">TuxGrid</a>, <span data-pt="que organiza as janelas.">which lays out the windows.</span></p>
+  <p><b>TuxJoy</b> <span data-pt="é da família do">belongs to the family of</span> <a href="https://ramosbiro.github.io/tuxkeys/">TuxKeys</a>, <span data-pt="o teclado na tela, do">the on-screen keyboard,</span> <a href="https://ramosbiro.github.io/tuxvolt/">TuxVolt</a>, <span data-pt="que controla o hardware, e do">which controls the hardware, and</span> <a href="https://ramosbiro.github.io/tuxgrid/">TuxGrid</a>, <span data-pt="que organiza as janelas.">which lays out the windows.</span></p>
   <p data-pt="Feito por Leandro Ramos. Sem vínculo com fabricantes. As marcas pertencem aos seus donos e só identificam os aparelhos.">Made by Leandro Ramos. Not affiliated with any manufacturer. Trademarks belong to their owners and only identify the devices.</p>
 </footer>
 <script src="site.js"></script>

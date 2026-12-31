@@ -15,7 +15,7 @@ const TEXTS = {
     gyro_steps: ['Lay the device on a flat surface.', 'Touch Start and do not touch it for five seconds.', 'It finishes by itself.'],
     calibrating: 'Calibrating…', success: 'done', failure: 'failed, try again', unknown: 'not done since it was turned on', calibration_note: 'The result is stored in the controllers themselves. If it does not feel right, calibrate again.',
     failed: 'That did not work', about_text: 'Settings, live test and calibration for the controllers built into Linux handhelds.', website: 'Website', code: 'Source code', report: 'Report a problem', donate: 'Donate', license: 'Free software, GPL 3.0 license. Not affiliated with any manufacturer.',
-    unsupported: 'This model is not supported yet', unsupported_text: 'TuxGrip knows each device by its own drawing, buttons and settings. You can help add yours by opening a request with the details below.', request: 'Request this model', driver_help: 'This device needs a kernel driver that this system does not have:',
+    unsupported: 'This model is not supported yet', unsupported_text: 'TuxJoy knows each device by its own drawing, buttons and settings. You can help add yours by opening a request with the details below.', request: 'Request this model', driver_help: 'This device needs a kernel driver that this system does not have:',
   },
   pt: {
     tab_live: 'Teste ao vivo', tab_settings: 'Ajustes', tab_gyro: 'Giroscópio', tab_calibration: 'Calibração', tab_about: 'Sobre',
@@ -32,7 +32,7 @@ const TEXTS = {
     gyro_steps: ['Deixe o aparelho numa superfície plana.', 'Toque em Começar e não encoste nele por cinco segundos.', 'A conclusão é automática.'],
     calibrating: 'Calibrando…', success: 'concluída', failure: 'falhou, tente novamente', unknown: 'ainda não feita desde que ligou', calibration_note: 'O resultado fica gravado nos próprios controles. Se necessário, calibre novamente.',
     failed: 'Não funcionou', about_text: 'Ajustes, teste ao vivo e calibração dos controles embutidos em portáteis com Linux.', website: 'Site', code: 'Código', report: 'Relatar um problema', donate: 'Doar', license: 'Programa livre, licença GPL 3.0. Sem vínculo com fabricantes.',
-    unsupported: 'Este modelo ainda não é reconhecido', unsupported_text: 'O TuxGrip conhece cada aparelho pelo desenho, botões e ajustes próprios. Você pode ajudar a incluir o seu, abrindo um pedido com os dados abaixo.', request: 'Pedir este modelo', driver_help: 'Este aparelho precisa de um driver que este sistema não tem:',
+    unsupported: 'Este modelo ainda não é reconhecido', unsupported_text: 'O TuxJoy conhece cada aparelho pelo desenho, botões e ajustes próprios. Você pode ajudar a incluir o seu, abrindo um pedido com os dados abaixo.', request: 'Pedir este modelo', driver_help: 'Este aparelho precisa de um driver que este sistema não tem:',
   },
   es: {
     tab_live: 'Prueba en vivo', tab_settings: 'Ajustes', tab_gyro: 'Giroscopio', tab_calibration: 'Calibración', tab_about: 'Acerca de',
@@ -49,7 +49,7 @@ const TEXTS = {
     gyro_steps: ['Deja el dispositivo en una superficie plana.', 'Toca Empezar y no lo toques durante cinco segundos.', 'Termina solo.'],
     calibrating: 'Calibrando…', success: 'hecha', failure: 'falló, inténtalo de nuevo', unknown: 'sin hacer desde que se encendió', calibration_note: 'El resultado se guarda en los propios mandos. Si no queda bien, calibra de nuevo.',
     failed: 'No funcionó', about_text: 'Ajustes, prueba en vivo y calibración de los mandos integrados en portátiles con Linux.', website: 'Sitio web', code: 'Código', report: 'Informar de un problema', donate: 'Donar', license: 'Software libre, licencia GPL 3.0. Sin relación con los fabricantes.',
-    unsupported: 'Este modelo aún no es compatible', unsupported_text: 'TuxGrip conoce cada dispositivo por su dibujo, sus botones y sus ajustes. Puedes ayudar a añadir el tuyo abriendo una petición con los datos de abajo.', request: 'Pedir este modelo', driver_help: 'Este dispositivo necesita un controlador del kernel que este sistema no tiene:',
+    unsupported: 'Este modelo aún no es compatible', unsupported_text: 'TuxJoy conoce cada dispositivo por su dibujo, sus botones y sus ajustes. Puedes ayudar a añadir el tuyo abriendo una petición con los datos de abajo.', request: 'Pedir este modelo', driver_help: 'Este dispositivo necesita un controlador del kernel que este sistema no tiene:',
   },
 }
 const asked = new URLSearchParams(location.search).get('lang') || navigator.language
