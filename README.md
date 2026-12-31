@@ -38,7 +38,12 @@ No handheld at hand? `tuxgrip --demo` simulates one.
 
 ## Made with
 
-Python 3 and its standard library read the controller through hidraw and write the driver settings through sysfs. A Mahony filter turns gyroscope and accelerometer into orientation. The screen is HTML, CSS and JavaScript with an SVG drawing, shown in a GTK 3 window with WebKitGTK or, without it, in your browser. polkit takes care of permissions: see [SECURITY.md](SECURITY.md).
+- **Program:** Python 3 with only its standard library, reading the controller through hidraw and writing the driver settings through sysfs.
+- **Orientation:** a Mahony filter turns gyroscope and accelerometer into the position of each controller.
+- **Screen:** HTML, CSS and JavaScript with an SVG drawing, in a GTK 3 window with WebKitGTK or, without it, in your browser.
+- **Central idea:** a data file describes each device, and only a small helper, started by polkit, runs as root. It receives a name and a value, never a path. See [SECURITY.md](SECURITY.md).
+
+Architecture, decisions, numbers and limits: **[TECHNOLOGY.md](TECHNOLOGY.md)**.
 
 The meaning of each bit of the controller and the scale of the gyroscope were learned from [InputPlumber](https://github.com/ShadowBlip/InputPlumber). Thank you!
 

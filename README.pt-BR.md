@@ -36,6 +36,11 @@ Sem o aparelho por perto? `tuxgrip --demo` simula um.
 
 ## Feito com
 
-Python 3, só com a biblioteca padrão, lendo o controle por hidraw e gravando os ajustes do driver por sysfs. Um filtro de Mahony transforma giroscópio e acelerômetro em orientação. A tela é HTML, CSS e JavaScript com desenho em SVG, numa janela GTK 3 com WebKitGTK. O polkit cuida das permissões.
+- **Programa:** Python 3, só com a biblioteca padrão, lendo o controle por hidraw e gravando os ajustes do driver por sysfs.
+- **Orientação:** um filtro de Mahony transforma giroscópio e acelerômetro na posição de cada controle.
+- **Tela:** HTML, CSS e JavaScript com desenho em SVG, em uma janela GTK 3 com WebKitGTK ou, sem ela, no navegador.
+- **Ideia central:** um arquivo de dados descreve cada aparelho, e só um auxiliar pequeno, iniciado pelo polkit, roda como root. Ele recebe um nome e um valor, nunca um caminho.
+
+Arquitetura, decisões, números e limites: **[TECNOLOGIA.md](TECNOLOGIA.md)**.
 
 Licença [GPL-3.0-or-later](LICENSE). Sem vínculo com fabricantes.
