@@ -12,7 +12,7 @@ async function call(path, body) {
   if (!answer.ok) throw new Error(data.error); return data
 }
 const realBackend = {
-  state: () => call('/api/state'), set: (name, value) => call('/api/set', { name, value }), zero: () => call('/api/zero', {}),
+  state: () => call('/api/state'), set: (name, value) => call('/api/set', { name, value }), zero: () => call('/api/zero', {}), tray: on => call('/api/tray', on),
   listen(tell) { const source = new EventSource('/api/events?token=' + TOKEN); source.onmessage = m => tell(JSON.parse(m.data)); source.onerror = () => { $('liveNote').textContent = t('reconnecting') } },
 }
 const backend = DEMO ? demoBackend : realBackend
@@ -55,6 +55,10 @@ function drawSettings() {
   if (offered('rumble')) cards.push(card(t('rumble'), null, label(t('strength')), choice('rumble'), offered('left_notify') && line(t('notify'), toggle(['left_notify', 'right_notify'], t('notify')))))
   if (offered('touchpad_enabled')) cards.push(card(t('touchpad'), toggle(['touchpad_enabled'], t('touchpad')), offered('touchpad_rumble') && line(t('touch_rumble'), toggle(['touchpad_rumble'], t('touch_rumble'))), offered('touchpad_strength') && [label(t('strength')), choice('touchpad_strength')]))
   if (offered('mouse_dpi')) cards.push(card(t('mouse'), null, label(t('dpi')), choice('mouse_dpi')))
+  if (state.tray !== undefined) {
+    const sw = make('button', { class: 'switch', role: 'switch', 'aria-checked': String(state.tray), 'aria-label': t('tray'), onclick: async () => { const on = !state.tray; await backend.tray(on); state.tray = on; drawSettings() } })
+    cards.unshift(card(t('tray'), sw, make('p', { class: 'note' }, t('tray_note')), state.gnome && make('a', { href: 'https://extensions.gnome.org/extension/615/appindicator-support/', target: '_blank', rel: 'noopener' }, 'GNOME: AppIndicator')))
+  }
   const facts = Object.entries(state.facts || {}).filter(([, v]) => v)
   cards.push(card(t('info'), null, make('dl', {}, ...facts.flatMap(([k, v]) => [make('dt', {}, t(k)), make('dd', {}, t(v))]))))
   $('settings').replaceChildren(...cards)

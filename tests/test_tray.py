@@ -3,8 +3,13 @@ import tempfile
 import unittest
 from unittest import mock
 
-from tuxjoy import APP_ID, tray
-from tuxjoy.tray import Tray
+try:
+    import gi  # noqa: F401
+except ImportError as error:
+    raise unittest.SkipTest("without PyGObject there is no icon") from error
+
+from tuxjoy import APP_ID, tray  # noqa: E402
+from tuxjoy.tray import Tray  # noqa: E402
 
 
 class TrayTest(unittest.TestCase):

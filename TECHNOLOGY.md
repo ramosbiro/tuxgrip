@@ -4,7 +4,7 @@
 
 TuxJoy tests, sets up and calibrates the built-in controllers of Linux gaming handhelds, on a drawing of the device itself. The hard part is that the raw input reports and the driver settings belong to root, while the interface is a web page. The project joins the two without giving the page, or the program that serves it, any administrator power beyond a closed list of settings.
 
-This document describes version 0.3.0, a beta.
+This document describes version 0.3.1, a beta.
 
 ## Stack
 

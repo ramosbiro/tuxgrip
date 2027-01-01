@@ -1,6 +1,6 @@
 # Maintainer: Leandro Ramos
 pkgname=tuxjoy
-pkgver=0.3.0
+pkgver=0.3.1
 pkgrel=1
 pkgdesc="Set up and test the controllers of Linux handhelds"
 arch=(any)

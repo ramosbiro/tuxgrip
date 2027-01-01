@@ -2,7 +2,7 @@
 
 This project follows [semantic versioning](https://semver.org).
 
-## 0.3.0 (2027-01-01)
+## 0.3.1 (2027-01-01)
 
 - **Icon in the notification area**, beside the clock: a touch opens TuxJoy, and the right button goes straight to the live test, the gyroscope or the calibration. Turn it on in Settings, the first card. It is a small process of its own, so the window does not stay in memory.
 - `tuxjoy --tab calibration` opens at that page.

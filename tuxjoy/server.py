@@ -10,7 +10,12 @@ import sys
 import threading
 import time
 
-from . import __version__, devices, legion_go, settings, tray
+from . import __version__, devices, legion_go, settings
+
+try:
+    from . import tray
+except ImportError:  # without PyGObject the page opens in the browser, and there is no icon
+    tray = None
 
 WEB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "web")
 TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml"}
@@ -105,7 +110,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
     def _state(self):
         controller = self.controller
-        base = {"version": __version__, "computer": devices.computer(), "tray": tray.enabled(), "gnome": tray.needs_extension()}
+        base = {"version": __version__, "computer": devices.computer(), **({"tray": tray.enabled(), "gnome": tray.needs_extension()} if tray else {})}
         if controller:
             profile = controller.profile
             base.update(settings.state(profile), device={key: profile[key] for key in ("id", "name", "maker", "drawing", "driver")})
@@ -133,7 +138,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
         body = self.rfile.read(min(size, 2000))
         if not self._allowed() or not self.controller:
             return self._send(403, {"error": "token"})
-        if self.path == "/api/tray":
+        if self.path == "/api/tray" and tray:
             tray.enable(body == b"true")
             return self._send(200, {"ok": True})
         if self.path == "/api/zero":
