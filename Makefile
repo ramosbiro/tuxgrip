@@ -17,7 +17,7 @@ demo:
 # The helper runs as root, so it and the profiles must belong to root: there is no installation in a home folder.
 install:
 	install -d $(APP)/devices $(APP)/web $(DESTDIR)$(PREFIX)/bin $(DESTDIR)$(PREFIX)/libexec
-	install -m644 tuxjoy/*.py $(APP)/
+	install -m644 tuxjoy/*.py tuxjoy/*.svg $(APP)/
 	install -m644 tuxjoy/devices/*.py tuxjoy/devices/*.json tuxjoy/devices/*.svg $(APP)/devices/
 	install -m644 tuxjoy/web/* $(APP)/web/
 	sed 's|@datadir@|$(DATADIR)|' data/tuxjoy.in > $(DESTDIR)$(PREFIX)/bin/tuxjoy

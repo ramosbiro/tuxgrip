@@ -4,7 +4,7 @@
 
 O TuxJoy testa, ajusta e calibra os controles embutidos de portáteis de jogos com Linux, sobre um desenho do próprio aparelho. A parte difícil é que os relatórios brutos de entrada e os ajustes do driver pertencem ao root, enquanto a interface é uma página web. O projeto une os dois sem dar à página, nem ao programa que a serve, poder de administrador além de uma lista fechada de ajustes.
 
-Este documento descreve a versão 0.2.0, uma beta.
+Este documento descreve a versão 0.3.0, uma beta.
 
 ## Stack
 

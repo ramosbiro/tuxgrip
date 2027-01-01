@@ -27,5 +27,5 @@
   <content_rating type="oars-1.1"/>
   <replaces><id>io.github.ramosbiro.TuxGrip</id></replaces>
   <provides><id>io.github.ramosbiro.TuxGrip.desktop</id></provides>
-  <releases><release version="0.2.0" date="2026-12-31"/><release version="0.1.2" date="2026-12-31"/><release version="0.1.1" date="2026-12-29"/><release version="0.1.0" date="2026-12-16"><description><p>First public version, with the Legion Go.</p></description></release></releases>
+  <releases><release version="0.3.0" date="2027-01-01"><description><p>An icon in the notification area, beside the clock, with a short menu.</p></description></release><release version="0.2.0" date="2026-12-31"/><release version="0.1.2" date="2026-12-31"/><release version="0.1.1" date="2026-12-29"/><release version="0.1.0" date="2026-12-16"><description><p>First public version, with the Legion Go.</p></description></release></releases>
 </component>

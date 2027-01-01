@@ -2,6 +2,12 @@
 
 This project follows [semantic versioning](https://semver.org).
 
+## 0.3.0 (2027-01-01)
+
+- **Icon in the notification area**, beside the clock: a touch opens TuxJoy, and the right button goes straight to the live test, the gyroscope or the calibration. Turn it on in Settings, the first card. It is a small process of its own, so the window does not stay in memory.
+- `tuxjoy --tab calibration` opens at that page.
+- The icon follows the colors of the panel, in KDE Plasma and in the other desktops that show these icons. GNOME needs the AppIndicator extension, and the settings have the link there.
+
 ## 0.2.0 (2026-12-31)
 
 - New name: TuxGrip is now TuxJoy. The new package takes the place of the old one; the command is `tuxjoy`.
